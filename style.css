@@ -87,13 +87,19 @@ header h1 {
 
 .urun-tanitim {
     display: flex;
+    flex-direction: row;
     align-items: center;
-    gap: 30px;
-    background-color: #fffaf0;
+    gap: 25px;
+
+    width: 85%;
+    max-width: 1050px;
+    margin: 25px auto;
     padding: 20px;
-    margin-bottom: 30px;
+
+    box-sizing: border-box;
+    background-color: #fffaf0;
     border-radius: 15px;
-    box-shadow: 0 3px 10px #00000020;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
 }
 
 .urun-tanitim img {
